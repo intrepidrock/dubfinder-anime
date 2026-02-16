@@ -1,0 +1,22 @@
+{
+  "name": "dubfinder-complete-anime",
+  "version": "2.0.0",
+  "description": "Complete anime add-on with catalogs and dubbed stream sorting",
+  "main": "dubfinder-complete.js",
+  "scripts": {
+    "start": "node dubfinder-complete.js"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "anime",
+    "dubbed",
+    "catalog",
+    "kitsu"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
